@@ -1,0 +1,27 @@
+name: CI for Java
+
+on:
+  push:
+    branches: [ "main", "develop" ]
+  pull_request:
+    branches: [ "main", "develop" ]
+
+jobs:
+  financial-batch-program:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: check
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: 'temurin'
+          java-version: '17'
+
+      - name: Compile Command
+        run: javac Main.java
+
+      - name: Optional Run Command
+        run: java Main 100
