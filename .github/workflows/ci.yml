@@ -1,4 +1,4 @@
-name: Finance batch for CI
+name: Financial batch for CI
 
 on:
   push:

@@ -1,8 +1,10 @@
 
 import java.io.BufferedWriter;
 import java.io.File;
-import java.io.FileWriter;
+import java.io.FileOutputStream;
+import java.io.OutputStreamWriter;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
 import java.util.List;
 import java.util.ArrayList;
 import java.time.LocalDate;
@@ -18,7 +20,7 @@ public class Main {
 
         // CLI args (Default: 100 records )
         int argsCount = 100;
-        String fileName = "finance.dat";
+        String fileName = "financial_batch.dat";
 
         if (args.length > 0) {
             try {
@@ -47,7 +49,6 @@ public class Main {
         DateTimeFormatter timeStamp = DateTimeFormatter.ofPattern("yyyyMMddHHmmss");
 
         // Address names
-        String[] prefectures = {"Tokyo", "Osaka"};
         int tokyoIndex = 0;
         int osakaIndex = 0;
 
@@ -58,11 +59,11 @@ public class Main {
             String pref;
             int localIndex;
             // Alternate Tokyo and Osaka by row
-            if (i % 2 != 0) { // 0 = Tokyo
+            if (i % 2 != 0) { // Odd = Tokyo
                 pref = "Tokyo";
                 tokyoIndex++;
                 localIndex = tokyoIndex;
-            } else { // 1 = Osaka (Remainder)
+            } else { // Even = Osaka (Remainder)
                 pref = "Osaka";
                 osakaIndex++;
                 localIndex = osakaIndex;
@@ -84,7 +85,7 @@ public class Main {
             String time = LocalDateTime.now().format(timeStamp);
             String transactionStatus = "0";
 
-            String totalrecords = dataId
+            String totalRecords = dataId
                     + dataType
                     + companyField
                     + address
@@ -100,7 +101,7 @@ public class Main {
                     + time
                     + transactionStatus;
 
-            records.add(totalrecords);
+            records.add(totalRecords);
         }
 
         new Main().datFile(records, fileName);
@@ -111,20 +112,21 @@ public class Main {
     private String datHeader() {
         StringBuilder sb = new StringBuilder(RECORD_LENGTH);
         sb.append("Header");
-        appendPadding(sb, " 20270101", RECORD_LENGTH);
+        appendPadding(sb, " 20270101");
         return sb.toString();
     }
 
     // Core logic method
     public void datFile(List<String> records, String fileName) {
-        try (BufferedWriter writer = new BufferedWriter(new FileWriter(fileName))) {
+        try (BufferedWriter writer = new BufferedWriter(
+                new OutputStreamWriter(new FileOutputStream(fileName), StandardCharsets.UTF_8))) {
             writer.write(datHeader());
             writer.newLine();
 
             StringBuilder sb = new StringBuilder(RECORD_LENGTH);
             for (String record : records) {
                 sb.setLength(0);
-                appendPadding(sb, record, RECORD_LENGTH);
+                appendPadding(sb, record);
                 writer.write(sb.toString());
                 writer.newLine();
             }
@@ -133,14 +135,13 @@ public class Main {
             writer.newLine();
         } catch (IOException e) {
             System.err.println("[ERROR] Failed to write file: " + e.getMessage());
-            e.printStackTrace();
         }
     }
 
     // Write padding method
-    private void appendPadding(StringBuilder sb, String value, int totalLength) {
+    private void appendPadding(StringBuilder sb, String value) {
         sb.append(value);
-        while (sb.length() < totalLength) {
+        while (sb.length() < RECORD_LENGTH) {
             sb.append(' ');
         }
     }
@@ -148,7 +149,7 @@ public class Main {
     private String datFooter(int totalCount) {
         StringBuilder sb = new StringBuilder(RECORD_LENGTH);
         sb.append("Footer Total Records Count");
-        appendPadding(sb, " " + String.valueOf(totalCount), RECORD_LENGTH);
+        appendPadding(sb, " " + totalCount);
         return sb.toString();
     }
 }
