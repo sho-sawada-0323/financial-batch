@@ -1,7 +1,10 @@
 
-# Financial Batch System for Java(GUI and CLI)
+# Financial Batch System for Java (GUI and CLI)
 
-A Java-based financial batch processing mock program that generates fixed-length records. This project demonstrates robust file I/O handling using `try-with-resources` and automated build/test pipelines via GitHub Actions (CI).
+A Java-based financial batch processing program that automatically generates fixed-length records.
+It features automated build-and-test pipelines via GitHub Actions (Continuous Integration).
+
+
 
 ## 🚀 Key Features
 * **Fixed-Length Record Generation**: Accurately formats and outputs headers, data records (with sequential IDs), and footers (total record counts).
