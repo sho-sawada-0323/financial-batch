@@ -4,7 +4,7 @@ A Java-based financial batch processing program that automatically generates fix
 It features automated build-and-test pipelines via GitHub Actions (Continuous Integration).
 
 ## Key Features
-**Fixed-Length Record**
+**Fixed-Length Record**      
 Processes and generates 10,000-byte data records,   
 with strict zero-byte padding for legacy financial system integration.   
 **Cross Platform Compatibility (macOS and Windows)**    
