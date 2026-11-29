@@ -1,15 +1,22 @@
 
 # Financial Batch System for Java (GUI and CLI)
-
 A Java-based financial batch processing program that automatically generates fixed-length records.  
 It features automated build-and-test pipelines via GitHub Actions (Continuous Integration).
 
+## Key Features
+・Fixed-Length Record
+Processes and generates 10,000-byte data records,
+with strict zero-byte padding for legacy financial system integration.
+・Cross Platform Compatibility (macOS and Windows)
+Compatible by supporting UTF-8 and Shift-JIS(MS932, etc...) encodings,
+effectively preventing character corruption in legacy environments.
+・
 
 
-## 🚀 Key Features
-* **Fixed-Length Record Generation**: Accurately formats and outputs headers, data records (with sequential IDs), and footers (total record counts).
-* **Secure File I/O**: Implements Java's standard `try-with-resources` to ensure proper resource management and exception handling.
-* **CI/CD Pipeline (GitHub Actions)**: Automated compilation and testing (`javac` / `java`) running on a Linux (Ubuntu) cloud environment upon every push.
+
+
+
+
 
 ## 🛠 Tech Stack
 * Java 17 (Eclipse Temurin)
