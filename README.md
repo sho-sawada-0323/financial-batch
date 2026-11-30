@@ -6,6 +6,8 @@ It features automated build-and-test pipelines via GitHub Actions (Continuous In
 ## Key Features
 **Fixed-Length Record**      
 Processes and generates 10,000-byte data records with strict zero-byte padding.      
+Employs explicit constant definition (RECORD_LENGTH = 10,000) to completely eliminate magic numbers       
+and uniform　sizing across the header, body, footer generators.       
 Supports flexible CLI arguments to dynamically generate custom record counts(e.g., 100 to 1000)      
 for legacy financial system integration.   
 
