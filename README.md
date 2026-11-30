@@ -9,8 +9,9 @@ Processes and generates 10,000-byte data records,
 with strict zero-byte padding for legacy financial system integration.   
 
 **Cross Platform Compatibility (macOS and Windows)**    
-Compatible by supporting UTF-8 and Shift-JIS(MS932, etc...) encodings,   
-effectively preventing character corruption in legacy environments.   
+Automated the Handling of Multi-byte character sets      
+to eliminate legacy encoding errors(UTF-8, Shift-JIS, MS932, etc.),    
+efficiently preventing character corruption in financial legacy environments.       
 
 
 
