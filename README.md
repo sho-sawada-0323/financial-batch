@@ -17,7 +17,7 @@ FileOutputStream and OutputStreamWriter with "StandardCharsets.UTF_8",
 efficiently preventing character corruption in financial legacy environments. 
 
 ## Tech Stack   　　　
-**Language:** Java       　　
+**Language:** Java                　　
 **Runtime / JDK:** Java 17 (Eclipse Temurin)           
 **Tools & CI/CD:** Git, GitHub Actions      
 **Environment:** GUI (Eclipse), CLI (Terminal)      
