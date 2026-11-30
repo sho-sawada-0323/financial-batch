@@ -46,7 +46,7 @@ efficiently preventing character corruption in financial legacy environments.
    git push origin main         
 3. Verify that the branch is set to "main -> main",      
    check that a green checkmark appears
-   next to your repository on the GitHub Actions page, 
+   next to your repository on the GitHub Actions page,    
    and complete.
 
 
