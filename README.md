@@ -45,8 +45,8 @@ efficiently preventing character corruption in financial legacy environments.
    git commit -m "Optional your commit message"      
    git push origin main         
 3. Verify that the branch is set to "main -> main",      
-   check that a green checkmark appears
-   next to your repository on the GitHub Actions page,       
+   check that a green checkmark appears        
+   next to your repository on the GitHub Actions page,     
    and complete.
 
 
