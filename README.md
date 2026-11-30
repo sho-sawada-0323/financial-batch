@@ -32,8 +32,8 @@ efficiently preventing character corruption in financial legacy environments.
    pwd      
 3.Compile the Java source file:      
    javac src/Main.java      
-4.Run the program(Optional parameter: e.g., 500. Default is 100):         
-   java -cp src Main 500         
+4.Run the program(Optional parameter: e.g., 200, Default is 100):         
+   java -cp src Main 200        
    and complete.                
 
 ## GitHub Actions (CI) Workflow         
@@ -45,7 +45,9 @@ efficiently preventing character corruption in financial legacy environments.
    git commit -m "Optional your commit message"      
    git push origin main         
 3. Verify that the branch is set to "main -> main",      
-   and complete.         
+   check that a green checkmark appears
+   next to your repository on the GitHub Actions page, 
+   and complete.
 
 
 
