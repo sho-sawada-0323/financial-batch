@@ -24,8 +24,32 @@ efficiently preventing character corruption in financial legacy environments.
 **Environment:** GUI (Eclipse), CLI (Terminal)      
 **Encoding Support:** UTF-8, Shift-JIS, MS932      
 
-## How to Run
-1. Clone or download the repository.
-2. Navigate to the project root directory in your terminal and compile:
-   ```bash
-   javac src/Main.java
+## How to Run      
+**Navigate to the project in your terminal to compile and run.**      
+1. Move to the project root directory:      
+   cd /path/to/financial-batch      
+2.Verify your current directory (optional):      
+   pwd      
+3.Compile the Java source file:      
+   javac src/Main.java      
+4.Run the program(Optional parameter: e.g., 500. Default is 100):         
+   java -cp src Main 500         
+Finishing Ganarated         
+
+## GitHub Actions (CI) Workflow         
+**Automate build and test pipelines on every push**         
+1. Move to the project root directory:         
+   cd /path/to/financial-batch      
+2. Commit and push to the main branch:      
+   git add .   
+   git commit -m "Optional your commit message"      
+   git push origin main         
+3. Verify that the branch is set to "main -> main",      
+   and complete.         
+
+
+
+
+
+
+
