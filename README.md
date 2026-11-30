@@ -34,7 +34,7 @@ efficiently preventing character corruption in financial legacy environments.
    javac src/Main.java      
 4.Run the program(Optional parameter: e.g., 500. Default is 100):         
    java -cp src Main 500         
-Finishing Ganarated         
+   and complete.                
 
 ## GitHub Actions (CI) Workflow         
 **Automate build and test pipelines on every push**         
