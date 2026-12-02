@@ -36,7 +36,11 @@ efficiently preventing character corruption in financial legacy environments.
    javac src/Main.java      
 4.Run the program(Optional parameter: e.g., 200, Default is 100):         
    java -cp src Main 200        
-   and complete.                
+   and complete.
+
+![Execution Output](Output.png)
+
+
 
 ## GitHub Actions (CI) Workflow         
 **Automate build and test pipelines on every push**         
@@ -50,9 +54,6 @@ efficiently preventing character corruption in financial legacy environments.
    check that a green checkmark appears        
    next to your repository on the GitHub Actions page,     
    and complete.
-
-![Execution Output](Output.png)
-
 
 
 
