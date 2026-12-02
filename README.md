@@ -51,6 +51,7 @@ efficiently preventing character corruption in financial legacy environments.
    next to your repository on the GitHub Actions page,     
    and complete.
 
+![Execution Output](Output.png)
 
 
 
