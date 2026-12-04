@@ -23,7 +23,7 @@ efficiently preventing character corruption in financial legacy environments.
 **Language:** Java              
 **Runtime / JDK:** Java 17 (Eclipse Temurin)           
 **Tools & CI/CD:** Git, GitHub Actions      
-**Environment:** GUI (Eclipse), CLI (Terminal)      
+**Environment:** GUI (IntelliJ), CLI (Terminal)      
 **Encoding Support:** UTF-8, Shift-JIS, MS932      
 
 ## How to Run (macOS)      
