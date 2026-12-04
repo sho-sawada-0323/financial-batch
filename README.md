@@ -26,7 +26,7 @@ efficiently preventing character corruption in financial legacy environments.
 **Environment:** GUI (Eclipse), CLI (Terminal)      
 **Encoding Support:** UTF-8, Shift-JIS, MS932      
 
-## How to Run(Mac OS)      
+## How to Run (Mac OS)      
 **Navigate to the project in your terminal to compile and run.**      
 1. Move to the project root directory:      
    cd /path/to/financial-batch      
