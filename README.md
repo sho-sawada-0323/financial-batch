@@ -42,7 +42,7 @@ efficiently preventing character corruption in financial legacy environments.
 
 
 
-## GitHub Actions (CI) Workflow         
+## GitHub Actions (CI) Workflow (Automated Build & Test)         
 **Automate build and test pipelines on every push**         
 1. Move to the project root directory:         
    cd /path/to/financial-batch      
